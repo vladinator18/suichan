@@ -1,0 +1,7 @@
+.invert-color {
+    filter: invert(100%);
+    width: 20vh;            /* Forces the image to be small */
+    height: auto;           /* Keeps the shape correct (not squished) */
+    filter: invert(100%);   /* Keeps your color flip */
+    vertical-align: middle; /* Aligns it nicely if you add text later */
+}

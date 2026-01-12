@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suisei Gallery</title>
+    
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="opening.css">
+    
+    <link rel="stylesheet" href="imagegallery.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="containerbg"></div>
+
+    <div class="container1">
+        <div class="plate">
+            <div class="black">
+                <div class="border">
+                    <div class="white">
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="player">
+            <div class="rect"></div>
+            <div class="circ"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="suuiseilogo.svg" class="invert-color" alt="White SVG"><h1>Hoshimachi Suisei</h1>
+    </header>
+
+    <div class="content">
+        
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Return to Main Page
+            </a>
+        </div>
+
+        <section id="gallery" class="card active">
+            <h2>Art Gallery</h2>
+            <p>artworks</p>
+            
+            <div class="gallery-grid" id="full-gallery">
+                </div>
+        </section>
+
+        <div style="height: 100px;"></div>
+    </div>
+
+    <footer>
+        <div class="audio-player">
+            <div class="album-cover" id="footerCover" style="background-color: #333;"></div>
+            <div class="player-controls">
+                <div class="song-info">
+                    <div class="song-title" id="footerTitle">Gallery Mode</div>
+                    <p class="artist">Hoshimachi Suisei</p>
+                </div>
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <div class="buttons">
+                    <button class="play-btn" id="playBtn">
+                        <svg viewBox="0 0 16 16" class="bi bi-play-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="white" d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                        </svg>
+                    </button>
+                    <button class="pause-btn" id="pauseBtn" style="display: none;">
+                        <svg viewBox="0 0 16 16" class="bi bi-pause-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="white" d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5zm5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <audio id="audio">
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <img class="lightbox-image" src="" alt="Gallery Image">
+            <div class="lightbox-nav">
+                <button class="lightbox-prev">&#8249;</button>
+                <button class="lightbox-next">&#8250;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="gallery.js"></script>
+</body>
+</html>
